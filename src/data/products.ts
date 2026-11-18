@@ -397,7 +397,7 @@ export const products: Product[] = [
         label: "8 × 9,94 cm",
         prices: [
           { qty: 100,  installment: 179.00, cash: 161.10 },
-          { qty: 200,  installment: 216.00, cash: 194.40 },
+          { qty: 250,  installment: 216.00, cash: 194.40 },
           { qty: 500,  installment: 299.00, cash: 269.10 },
           { qty: 1000, installment: 439.00, cash: 395.10 },
           { qty: 2000, installment: 795.00, cash: 715.50 },
@@ -920,7 +920,7 @@ export const products: Product[] = [
         label: "17,9 × 4,8 cm",
         prices: [
           { qty: 100,  installment: 179.00, cash: 161.10 },
-          { qty: 200,  installment: 216.00, cash: 194.40 },
+          { qty: 250,  installment: 216.00, cash: 194.40 },
           { qty: 500,  installment: 299.00, cash: 269.10 },
           { qty: 1000, installment: 439.00, cash: 395.10 },
           { qty: 2000, installment: 795.00, cash: 715.50 },
