@@ -859,20 +859,6 @@ const productPagesRaw: ProductPageConfig[] = [
     ],
   },
   {
-    slug: "ecobag-personalizada-30x30-cm",
-    productIds: ["ecobag-30x30"],
-    displayName: "Ecobag Personalizada 30x30 cm",
-    categorySlug: "sacolinhas-personalizadas-para-semijoias",
-    categoryLabel: "Sacolinhas",
-    seoTitle: "Ecobag Personalizada 30x30 cm | GS Cartões",
-    seoDescription: "Ecobag personalizada 30x30 cm em tecido microfibra, com a logo e identidade visual da sua marca de semijoias. Acabamento elegante e reutilizável.",
-    longDescription: [
-      "A Ecobag 30x30 cm em tecido microfibra é uma embalagem reutilizável e sofisticada, perfeita para entregar conjuntos completos de semijoias e fidelizar clientes que valorizam apresentação.",
-      "Estampa colorida na parte externa com a sua logo e identidade visual. Não trabalhamos com fidelização de cores — variações leves de tonalidade entre lotes são normais.",
-    ],
-    faqs: wrapFaqs([{ q: "A ecobag pode ser usada como sacola de presente?", a: "Sim. Por ser reutilizável e ter visual elegante, é muito usada como sacola de presente e ação de fidelização." }]),
-  },
-  {
     slug: "embalagem-almofada-personalizada-8x8-5-cm",
     productIds: ["embalagem-almofada"],
     displayName: "Embalagem Almofada Personalizada 8x8,5 cm",
@@ -930,7 +916,7 @@ const productPagesRaw: ProductPageConfig[] = [
       { name: "Prata", hex: "#AAABAF" },
     ],
     longDescription: [
-      "A Fita de Cetim Personalizada é o acabamento que fecha a embalagem com a identidade da sua marca. O rolo vem com 50 metros de fita de cetim com brilho acetinado, pronta para amarrar caixinhas, sacolinhas, ecobags e kits de presente.",
+      "A Fita de Cetim Personalizada é o acabamento que fecha a embalagem com a identidade da sua marca. O rolo vem com 50 metros de fita de cetim com brilho acetinado, pronta para amarrar caixinhas, sacolinhas e kits de presente.",
       "A sua logo é impressa ao longo de toda a fita, em 1 cor, nas opções dourado ou prata. O resultado é um laço com cara de marca: o nome aparece repetido na fita e fica visível assim que o pacote chega às mãos da cliente.",
       "Você escolhe a largura que combina com a sua embalagem — 15 mm para um laço mais delicado ou 22 mm para um acabamento mais robusto — e a cor da fita entre as opções do mostruário: amarelo, azul-claro, azul-marinho, branco, bege, preto, rosa-bebê, pink, laranja, lilás, marrom, vinho, cinza, verde e vermelho.",
       "A arte é 100% personalizada e a mesma fita pode ser usada em diferentes embalagens do seu pedido. Não acompanha a caixa ilustrada nas fotos, e não trabalhamos com fidelização de cores: pequenas variações de tonalidade entre lotes são normais no processo de impressão.",

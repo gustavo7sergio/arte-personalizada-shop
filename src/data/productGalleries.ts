@@ -62,8 +62,6 @@ import sacolaAcess21Med from "@/assets/products/measures/sacola-personalizada-pa
 import sacolaAcess12Med from "@/assets/products/measures/sacola-personalizada-para-acessorios-12x12x6-cm.jpg";
 import sacolaAcess21Foto2 from "@/assets/products/photos/sacola-acessorios-21x15x7-foto-2.jpg";
 import sacolaAcess12Foto2 from "@/assets/products/photos/sacola-acessorios-12x12x6-foto-2.jpg";
-import ecobag30Med from "@/assets/products/measures/ecobag-personalizada-30x30-cm.jpg";
-import ecobag30Foto2 from "@/assets/products/photos/ecobag-30x30-foto-2.jpg";
 import fitaCetimFoto2 from "@/assets/products/photos/fita-de-cetim-personalizada-foto-2.jpg";
 import tagBraceletesFoto2 from "@/assets/products/photos/tag-para-braceletes-foto-2.jpg";
 import displayPixMed from "@/assets/products/measures/display-pix-personalizado-10x15-cm.jpg";
@@ -325,10 +323,6 @@ export const productGalleryExtras: Record<string, GalleryImage[]> = {
   "sacola-personalizada-para-acessorios-12x12x6-cm": [
     { src: sacolaAcess12Med, type: "measurement", alt: "Sacola personalizada para acessórios 12x12x6 cm — medidas" },
     { src: sacolaAcess12Foto2, type: "photo", alt: "Sacola personalizada para acessórios 12x12x6 cm — modelo Avile branca com detalhe cobre" },
-  ],
-  "ecobag-personalizada-30x30-cm": [
-    { src: ecobag30Med, type: "measurement", alt: "Ecobag personalizada 30x30 cm — medidas" },
-    { src: ecobag30Foto2, type: "photo", alt: "Ecobag personalizada 30x30 cm — modelo Lumière Semijoias em uso" },
   ],
   "fita-de-cetim-personalizada-rolo-50-metros": [
     { src: fitaCetimFoto2, type: "photo", alt: "Fita de cetim personalizada — laço em caixa bege com a logo impressa" },

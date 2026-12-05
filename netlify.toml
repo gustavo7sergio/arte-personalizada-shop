@@ -7,6 +7,11 @@
   NPM_VERSION = "10.5.0"
 
 [[redirects]]
+  from = "/produto/ecobag-personalizada-30x30-cm"
+  to = "/categoria/sacolinhas-personalizadas-para-semijoias"
+  status = 301
+
+[[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200

@@ -5,11 +5,10 @@ import {
   getBadgesForProductIds,
 } from "@/data/productBadges";
 
-// Os quatro produtos que já tiveram o selo "✨ Lançamento".
+// Os três produtos que já tiveram o selo "✨ Lançamento".
 const FORMER_LAUNCH_IDS = [
   "sacola-acessorios-21x15x7",
   "sacola-acessorios-12x12x6",
-  "ecobag-30x30",
   "embalagem-almofada",
 ];
 
@@ -18,7 +17,7 @@ describe("selo de lançamento removido", () => {
     expect(getProductBadges(id)).toEqual([]);
   });
 
-  it("não mostra selo de lançamento ao agrupar os quatro produtos", () => {
+  it("não mostra selo de lançamento ao agrupar os três produtos", () => {
     expect(getBadgesForProductIds(FORMER_LAUNCH_IDS)).toEqual([]);
   });
 });

@@ -227,39 +227,6 @@ export const products: Product[] = [
   },
 
   {
-    id: "ecobag-30x30",
-    name: "Ecobag Personalizada",
-    subtitle: "30 × 30 cm",
-    category: "Sacolinhas",
-    material: "Tecido microfibra",
-    specs: [
-      "Tecido microfibra",
-      "Costura reforçada",
-      "Colorido na parte externa",
-      "NÃO trabalhamos com fidelização de cores",
-    ],
-    highlights: ["10% OFF NO PIX", "6x SEM JUROS"],
-    variants: [
-      {
-        label: "30 × 30 cm",
-        dimensions: "30 x 30 cm",
-        prices: [
-          { qty: 5,  installment: 149.00, cash: 134.10, unitPrice: 26.82 },
-          { qty: 10, installment: 249.00, cash: 224.10, unitPrice: 22.41 },
-          { qty: 25, installment: 499.00, cash: 449.10, unitPrice: 17.96 },
-          { qty: 50, installment: 879.00, cash: 791.10, unitPrice: 15.82 },
-        ],
-      },
-    ],
-  },
-
-
-
-
-
-
-
-  {
     id: "fita-de-cetim",
     name: "Fita de Cetim Personalizada",
     subtitle: "Rolo com 50 metros",
