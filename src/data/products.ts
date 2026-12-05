@@ -654,12 +654,12 @@ export const products: Product[] = [
       {
         label: "3,9 × 1,7 cm",
         prices: [
-          { qty: 200,  installment: 134.00, cash: 120.60 },
-          { qty: 400,  installment: 157.00, cash: 141.30 },
-          { qty: 1000, installment: 179.00, cash: 161.10 },
-          { qty: 2000, installment: 216.00, cash: 194.40 },
-          { qty: 4000, installment: 339.00, cash: 305.10 },
-          { qty: 8000, installment: 628.00, cash: 565.20 },
+          { qty: 200, installment: 143.00, cash: 128.70, unitPrice: 0.64 },
+          { qty: 400, installment: 164.00, cash: 147.60, unitPrice: 0.37 },
+          { qty: 1000, installment: 186.00, cash: 167.40, unitPrice: 0.17 },
+          { qty: 2000, installment: 207.00, cash: 186.30, unitPrice: 0.09 },
+          { qty: 4000, installment: 358.00, cash: 322.20, unitPrice: 0.08 },
+          { qty: 8000, installment: 672.00, cash: 604.80, unitPrice: 0.08 },
         ],
       },
     ],
@@ -1142,13 +1142,13 @@ export const products: Product[] = [
       {
         label: "8,7×4,8 cm / 8,8×4,8 cm / 7×4,8 cm",
         prices: [
-          { qty: 50,   installment: 134.00, cash: 120.60 },
-          { qty: 100,  installment: 157.00, cash: 141.30 },
-          { qty: 250,  installment: 179.00, cash: 161.10 },
-          { qty: 500,  installment: 216.00, cash: 194.40 },
-          { qty: 1000, installment: 239.00, cash: 215.10 },
-          { qty: 2000, installment: 409.00, cash: 368.10 },
-          { qty: 5000, installment: 809.00, cash: 728.10 },
+          { qty: 50, installment: 143.00, cash: 128.70, unitPrice: 2.57 },
+          { qty: 100, installment: 164.00, cash: 147.60, unitPrice: 1.48 },
+          { qty: 250, installment: 186.00, cash: 167.40, unitPrice: 0.67 },
+          { qty: 500, installment: 207.00, cash: 186.30, unitPrice: 0.37 },
+          { qty: 1000, installment: 225.00, cash: 202.50, unitPrice: 0.20 },
+          { qty: 2000, installment: 396.00, cash: 356.40, unitPrice: 0.18 },
+          { qty: 5000, installment: 858.00, cash: 772.20, unitPrice: 0.15 },
         ],
       },
     ],
@@ -1226,8 +1226,8 @@ export const products: Product[] = [
       {
         label: "6,5 × 2,3 cm",
         prices: [
-          { qty: 100, installment: 134.00, cash: 120.60 },
-          { qty: 200, installment: 157.00, cash: 141.30 },
+          { qty: 100, installment: 143.00, cash: 128.70, unitPrice: 1.29 },
+          { qty: 200, installment: 164.00, cash: 147.60, unitPrice: 0.74 },
         ],
       },
     ],
@@ -1252,7 +1252,7 @@ export const products: Product[] = [
       {
         label: "600 unidades (mix de formatos)",
         prices: [
-          { qty: 600, installment: 673.00, cash: 605.70, unitPrice: 1.01 },
+          { qty: 600, installment: 718.00, cash: 646.20, unitPrice: 1.08 },
         ],
       },
     ],
@@ -1279,7 +1279,7 @@ export const products: Product[] = [
       {
         label: "800 unidades (mix de formatos)",
         prices: [
-          { qty: 800, installment: 762.00, cash: 685.80, unitPrice: 0.86 },
+          { qty: 800, installment: 813.00, cash: 731.70, unitPrice: 0.91 },
         ],
       },
     ],
@@ -1304,7 +1304,7 @@ export const products: Product[] = [
       {
         label: "5.000 unidades (mix de formatos)",
         prices: [
-          { qty: 5000, installment: 1049.00, cash: 944.10, unitPrice: 0.19 },
+          { qty: 5000, installment: 1124.00, cash: 1011.60, unitPrice: 0.20 },
         ],
       },
     ],
@@ -1329,7 +1329,7 @@ export const products: Product[] = [
       {
         label: "6.000 unidades (mix de formatos)",
         prices: [
-          { qty: 6000, installment: 1199.00, cash: 1079.10, unitPrice: 0.18 },
+          { qty: 6000, installment: 1282.00, cash: 1153.80, unitPrice: 0.19 },
         ],
       },
     ],
@@ -1353,7 +1353,7 @@ export const products: Product[] = [
     variants: [
       {
         label: "300 unidades (mix de formatos)",
-        prices: [{ qty: 300, installment: 435.00, cash: 391.50, unitPrice: 1.31 }],
+        prices: [{ qty: 300, installment: 463.00, cash: 416.70, unitPrice: 1.39 }],
       },
     ],
   },
@@ -1376,7 +1376,7 @@ export const products: Product[] = [
     variants: [
       {
         label: "300 unidades (mix de formatos)",
-        prices: [{ qty: 300, installment: 409.00, cash: 368.10, unitPrice: 1.23 }],
+        prices: [{ qty: 300, installment: 436.00, cash: 392.40, unitPrice: 1.31 }],
       },
     ],
   },
@@ -1399,7 +1399,7 @@ export const products: Product[] = [
     variants: [
       {
         label: "400 unidades (mix de formatos)",
-        prices: [{ qty: 400, installment: 409.00, cash: 368.10, unitPrice: 0.92 }],
+        prices: [{ qty: 400, installment: 436.00, cash: 392.40, unitPrice: 0.98 }],
       },
     ],
   },
