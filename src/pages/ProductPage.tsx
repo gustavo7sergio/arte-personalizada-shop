@@ -502,16 +502,32 @@ const ProductPage = () => {
 
               {/* Especificações */}
               <div className="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <div className="rounded-xl border border-border bg-card/50 p-4">
+                <div className={`rounded-xl border border-border bg-card/50 p-4 ${!additionals || additionals.length === 0 ? "sm:col-span-2" : ""}`}>
                   <div className="flex items-end gap-2">
                     <div className="min-w-0 flex-1">
                       <p className="text-xs font-body font-semibold text-foreground mb-2 uppercase tracking-wider">Informações técnicas</p>
                       <ul className="space-y-1">
-                        {specs.map((s, i) => (
-                          <li key={i} className="text-xs font-body text-muted-foreground flex gap-1.5">
-                            <span className="text-primary mt-0.5">•</span>{s.replace(/×/g, "x")}
-                          </li>
-                        ))}
+                        {specs.map((s, i) => {
+                          const kit = s.match(/^Kit inclui:\s*(.+)$/i);
+                          if (kit) {
+                            const parts = kit[1].split(/\s*\+\s*/).filter(Boolean);
+                            return (
+                              <li key={i} className="text-xs font-body text-muted-foreground pt-1">
+                                <div className="flex gap-1.5"><span className="text-primary mt-0.5">•</span><span className="font-semibold text-foreground">Kit inclui:</span></div>
+                                <ul className="mt-1.5 ml-3 space-y-1 border-l border-border pl-3">
+                                  {parts.map((part, j) => (
+                                    <li key={j} className="leading-relaxed">{part.replace(/×/g, "x")}</li>
+                                  ))}
+                                </ul>
+                              </li>
+                            );
+                          }
+                          return (
+                            <li key={i} className="text-xs font-body text-muted-foreground flex gap-1.5">
+                              <span className="text-primary mt-0.5">•</span>{s.replace(/×/g, "x")}
+                            </li>
+                          );
+                        })}
                         <li className="text-xs font-body text-muted-foreground flex gap-1.5">
                           <span className="text-primary mt-0.5">•</span>{prazoShortLine(config).replace(/×/g, "x")}
                         </li>
