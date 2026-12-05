@@ -980,6 +980,60 @@ export const products: Product[] = [
     ],
   },
 
+  {
+    id: "certificado-garantia-7x10",
+    name: "Certificado de Garantia",
+    subtitle: "7 × 10 cm",
+    category: "Cartões",
+    material: "Papel couchê 120g",
+    specs: [
+      "Papel couchê 120g",
+      "Frente colorida, verso branco",
+      "Sem verniz",
+      "NÃO trabalhamos com fidelização de cores",
+    ],
+    highlights: ["10% OFF NO PIX", "6x SEM JUROS"],
+    variants: [
+      {
+        label: "7 × 10 cm",
+        dimensions: "7 x 10 cm",
+        prices: [
+          { qty: 200,   installment: 89.00,  cash: 80.10 },
+          { qty: 500,   installment: 159.00, cash: 143.10 },
+          { qty: 1000,  installment: 249.00, cash: 224.10 },
+          { qty: 2000,  installment: 379.00, cash: 341.10 },
+          { qty: 5000,  installment: 489.00, cash: 440.10 },
+        ],
+      },
+    ],
+  },
+  {
+    id: "certificado-garantia-10x14",
+    name: "Certificado de Garantia",
+    subtitle: "10 × 14 cm",
+    category: "Cartões",
+    material: "Papel couchê 120g",
+    specs: [
+      "Papel couchê 120g",
+      "Frente colorida, verso branco",
+      "Sem verniz",
+      "NÃO trabalhamos com fidelização de cores",
+    ],
+    highlights: ["10% OFF NO PIX", "6x SEM JUROS"],
+    variants: [
+      {
+        label: "10 × 14 cm",
+        dimensions: "10 x 14 cm",
+        prices: [
+          { qty: 100,   installment: 79.00,  cash: 71.10 },
+          { qty: 250,   installment: 119.00, cash: 107.10 },
+          { qty: 500,   installment: 179.00, cash: 161.10 },
+          { qty: 1000,  installment: 219.00, cash: 197.10 },
+        ],
+      },
+    ],
+  },
+
   // ─── TAGS (continuação) ────────────────────────────────────────────
   {
     id: "tag-acessorios-grande",

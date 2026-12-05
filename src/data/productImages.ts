@@ -29,6 +29,8 @@ import cartaoAgradecimentoP from "@/assets/products/minicartaodeagradecimento.jp
 import certificadoGarantia from "@/assets/products/certificadodegarantia8-8x4-8cm.jpg";
 import certificadoGarantiaMini from "@/assets/products/minicertificadodegarantia.jpg";
 import certificadoGarantiaDorado from "@/assets/products/certificadodegarantiacomdobra8-8x4-8cm.jpg";
+import certificadoGarantia7x10 from "@/assets/products/certificadodegarantia7x10cm.jpg";
+import certificadoGarantia10x14 from "@/assets/products/certificadodegarantia10x14cm.jpg";
 import etiquetaRoupas from "@/assets/products/etiquetaderoupas.jpg";
 import etiquetaRoupasEspecial from "@/assets/products/etiquetaderoupasformatoespecial.jpg";
 import miniEtiquetaRoupas from "@/assets/products/minietiquetaderoupas.jpg";
@@ -159,6 +161,8 @@ export const productImages: Record<string, string | string[]> = {
   "certificado-garantia": certificadoGarantia,
   "certificado-garantia-mini": certificadoGarantiaMini,
   "certificado-garantia-dobrado": certificadoGarantiaDorado,
+  "certificado-garantia-7x10": certificadoGarantia7x10,
+  "certificado-garantia-10x14": certificadoGarantia10x14,
 
   // Etiquetas de Roupas
   "etiqueta-roupas": etiquetaRoupas,
