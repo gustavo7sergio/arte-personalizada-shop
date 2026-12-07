@@ -31,9 +31,10 @@ export const products: Product[] = [
     name: "Sacolinha para Acessórios",
     subtitle: "16,5 × 12 × 4,5 cm",
     category: "Sacolinhas",
-    material: "Papel couchê 250g",
+    material: "Papel couchê 300g (10, 25 e 50 unidades) / 250g (a partir de 100 unidades)",
     specs: [
-      "Papel couchê 250g",
+      "Papel couchê 300g, sem verniz: 10, 25 e 50 unidades",
+      "Papel couchê 250g: a partir de 100 unidades",
       "Não acompanha laço",
       "Colorido na parte externa",
       "NÃO trabalhamos com fidelização de cores",
@@ -44,6 +45,9 @@ export const products: Product[] = [
         label: "Única",
         dimensions: "16,5 x 12 x 4,5 cm",
         prices: [
+          { qty: 10, installment: 129.00, cash: 116.10, unitPrice: 11.61 },
+          { qty: 25, installment: 289.00, cash: 260.10, unitPrice: 10.40 },
+          { qty: 50, installment: 489.00, cash: 440.10, unitPrice: 8.80 },
           { qty: 100, installment: 676.00, cash: 608.40, unitPrice: 6.08 },
           { qty: 250, installment: 1106.00, cash: 995.40, unitPrice: 3.98 },
           { qty: 500, installment: 1527.00, cash: 1374.30, unitPrice: 2.75 },
