@@ -54,6 +54,8 @@ import tagPulseira88x48v2 from "@/assets/products/tagdepulseira8-8x4-8cmversao2.
 import tagPulseira84x98 from "@/assets/products/tagdepulseira8-4x9-8cm.jpg";
 import tagPulseira88x994 from "@/assets/products/tagdepulseira8-8x9-94cm.jpg";
 import tagPulseira13x48 from "@/assets/products/tagdepulseira13x4-8cm.jpg";
+import tagHotStampingP from "@/assets/products/tags-hot-stamping-pequena.jpg";
+import tagHotStampingM from "@/assets/products/tags-hot-stamping-media.jpg";
 import tagAcessoriosPadraoP from "@/assets/products/tags-acessorios-padronizado-p.jpg";
 import tagAcessoriosPadraoM from "@/assets/products/tags-acessorios-padronizado-m.jpg";
 import tagSemaninha from "@/assets/products/tagsemaninha.jpg";
@@ -147,6 +149,8 @@ export const productImages: Record<string, string | string[]> = {
 
   // Tags de Acessórios
   "tag-acessorios-grande": tagAcessoriosGrande,
+  "tag-hot-stamping-p": tagHotStampingP,
+  "tag-hot-stamping-m": tagHotStampingM,
   "tag-acessorios-padronizada-p": tagAcessoriosPadraoP,
   "tag-acessorios-padronizada-m": tagAcessoriosPadraoM,
   "tag-semaninha": tagSemaninha,

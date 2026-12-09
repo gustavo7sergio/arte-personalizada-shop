@@ -1212,6 +1212,60 @@ export const products: Product[] = [
     ],
   },
   {
+    id: "tag-hot-stamping-p",
+    name: "Tag de Acessórios Hot Stamping",
+    subtitle: "Formato Padronizado Pequeno",
+    category: "Tags de Acessórios",
+    material: "Papel couchê 300g",
+    specs: [
+      "Papel couchê 300g",
+      "Fosco frente e verso",
+      "Hot stamping na cor de sua escolha",
+      "NÃO trabalhamos com fidelização de cores",
+      "NÃO É POSSÍVEL MUDAR CORTES E FUROS NESSAS TAGS",
+      "Arte 100% personalizada",
+      "Formatos disponíveis: 4,25×4,8cm / 4×4cm / 4×3cm",
+    ],
+    highlights: ["10% OFF NO PIX", "6x SEM JUROS"],
+    variants: [
+      {
+        label: "4,25×4,8 cm / 4×4 cm / 4×3 cm",
+        prices: [
+          { qty: 1000, installment: 726.00, cash: 653.40, unitPrice: 0.65 },
+          { qty: 2000, installment: 1095.00, cash: 985.50, unitPrice: 0.49 },
+        ],
+      },
+    ],
+  },
+  {
+    id: "tag-hot-stamping-m",
+    name: "Tag de Acessórios Hot Stamping",
+    subtitle: "Formato Padronizado Médio",
+    category: "Tags de Acessórios",
+    material: "Papel couchê 300g",
+    specs: [
+      "Papel couchê 300g",
+      "Fosco frente e verso",
+      "Hot stamping na cor de sua escolha",
+      "NÃO trabalhamos com fidelização de cores",
+      "NÃO É POSSÍVEL MUDAR CORTES E FUROS NESSAS TAGS",
+      "Arte 100% personalizada",
+      "Formatos disponíveis: 8,8×4,8cm / 7×4,8cm",
+    ],
+    highlights: ["10% OFF NO PIX", "6x SEM JUROS"],
+    variants: [
+      {
+        label: "8,8×4,8 cm / 7×4,8 cm",
+        prices: [
+          { qty: 500, installment: 649.00, cash: 584.10, unitPrice: 1.17 },
+          { qty: 1000, installment: 913.00, cash: 821.70, unitPrice: 0.82 },
+          { qty: 2000, installment: 1606.00, cash: 1445.40, unitPrice: 0.72 },
+          { qty: 5000, installment: 2531.00, cash: 2277.90, unitPrice: 0.46 },
+        ],
+      },
+    ],
+  },
+  {
     id: "tag-anel-3-3x2-6",
     name: "Tag de Anel",
     subtitle: "3,3 × 2,6 cm",

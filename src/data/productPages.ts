@@ -681,6 +681,48 @@ const productPagesRaw: ProductPageConfig[] = [
     ],
   },
   {
+    slug: "tag-de-acessorios-hot-stamping-pequena",
+    productIds: ["tag-hot-stamping-p"],
+    displayName: "Tag de Acessórios Hot Stamping Pequena",
+    categorySlug: "tags-personalizadas-para-semijoias",
+    categoryLabel: "Tags para Semijoias",
+    seoTitle: "Tag de Acessórios Hot Stamping Pequena | GS Cartões",
+    seoDescription: "Tag de acessórios com hot stamping nos formatos 4,25x4,8 / 4x4 / 4x3 cm. Papel couchê 300g fosco e arte 100% personalizada.",
+    longDescription: [
+      "As tags com hot stamping dão um acabamento metalizado e sofisticado à sua marca, ideal para destacar logo e detalhes da arte.",
+      "Você escolhe o modelo padronizado e a cor do hot stamping, e personalizamos toda a arte com a identidade da sua marca.",
+      "Por se tratar de uma linha padronizada, não é possível alterar o formato, as medidas, a posição dos furos ou os cortes da tag.",
+      "Produzidas em papel couchê 300g com acabamento fosco frente e verso."
+    ],
+    faqs: [
+      { q: "Posso escolher a cor do hot stamping?", a: "Sim. Você escolhe a cor do hot stamping no momento do pedido." },
+      { q: "Posso alterar o tamanho, o formato ou os furos?", a: "Não. Como essa é uma linha de tags padronizadas, não é possível alterar as medidas, o formato, os furos ou os cortes." },
+      { q: "Qual papel é utilizado?", a: "Papel couchê 300g com acabamento fosco frente e verso." },
+      { q: "Como funciona o pagamento?", a: "Você pode pagar em até 6x sem juros no cartão ou aproveitar 10% de desconto no pagamento via PIX." }
+    ],
+  },
+  {
+    slug: "tag-de-acessorios-hot-stamping-media",
+    productIds: ["tag-hot-stamping-m"],
+    displayName: "Tag de Acessórios Hot Stamping Média",
+    categorySlug: "tags-personalizadas-para-semijoias",
+    categoryLabel: "Tags para Semijoias",
+    seoTitle: "Tag de Acessórios Hot Stamping Média | GS Cartões",
+    seoDescription: "Tag de acessórios com hot stamping nos formatos 8,8x4,8 / 7x4,8 cm. Papel couchê 300g fosco e arte 100% personalizada.",
+    longDescription: [
+      "As tags com hot stamping dão um acabamento metalizado e sofisticado à sua marca, ideal para destacar logo e detalhes da arte.",
+      "Você escolhe o modelo padronizado e a cor do hot stamping, e personalizamos toda a arte com a identidade da sua marca.",
+      "Por se tratar de uma linha padronizada, não é possível alterar o formato, as medidas, a posição dos furos ou os cortes da tag.",
+      "Produzidas em papel couchê 300g com acabamento fosco frente e verso."
+    ],
+    faqs: [
+      { q: "Posso escolher a cor do hot stamping?", a: "Sim. Você escolhe a cor do hot stamping no momento do pedido." },
+      { q: "Posso alterar o tamanho, o formato ou os furos?", a: "Não. Como essa é uma linha de tags padronizadas, não é possível alterar as medidas, o formato, os furos ou os cortes." },
+      { q: "Qual papel é utilizado?", a: "Papel couchê 300g com acabamento fosco frente e verso." },
+      { q: "Como funciona o pagamento?", a: "Você pode pagar em até 6x sem juros no cartão ou aproveitar 10% de desconto no pagamento via PIX." }
+    ],
+  },
+  {
     slug: "tag-de-anel-personalizada-3-3x2-6-cm",
     productIds: ["tag-anel-3-3x2-6"],
     displayName: "Tag de Anel Personalizada 3,3x2,6 cm",
