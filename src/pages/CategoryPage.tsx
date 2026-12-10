@@ -17,6 +17,7 @@ import ProductBadges from "@/components/ProductBadges";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { categoryContent } from "@/data/categoryContent";
+import { cardCategoryPriority } from "@/lib/cardCategoryOrder";
 
 const formatCurrency = (value: number) =>
   value.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
@@ -403,7 +404,13 @@ const CategoryPage = () => {
       const page = productPageByProductId(p.id);
       return !page || page.productIds[0] === p.id;
     })
-    .sort((a, b) => getGroupKey(a).localeCompare(getGroupKey(b)));
+    .sort((a, b) => {
+      if (categoryName === "Cartões") {
+        const priority = cardCategoryPriority(a.id) - cardCategoryPriority(b.id);
+        if (priority !== 0) return priority;
+      }
+      return getGroupKey(a).localeCompare(getGroupKey(b));
+    });
 
   const content = categoryContent[categorySlug ?? ""];
   const pageTitle = content?.seoTitle ?? `${displayName} | GS Cartões`;

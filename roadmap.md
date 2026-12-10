@@ -55,3 +55,7 @@
 - [x] Manter JavaScript funcional sem refatorações de baixo retorno
 - [x] Corrigir e validar landmarks, estados e nomes acessíveis
 - [x] Validar visual, interações, tipos, testes e compilação
+
+# Catálogo solicitado
+- [x] Finalizar conferência das novas tags Hot Stamping.
+- [x] Ordenar Cartões: visitas, garantia equivalente, mini agradecimento, mini garantia e demais.
